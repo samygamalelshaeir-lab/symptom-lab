@@ -1,0 +1,35 @@
+{
+  "compared_pairs": 4,
+  "cases_compared": 40000,
+  "differences": 0,
+  "runs": [
+    {
+      "rules": "warn",
+      "scheme": "full-record",
+      "cases": 10000,
+      "differences": 0,
+      "first_differences": []
+    },
+    {
+      "rules": "warn",
+      "scheme": "interview",
+      "cases": 10000,
+      "differences": 0,
+      "first_differences": []
+    },
+    {
+      "rules": "old",
+      "scheme": "full-record",
+      "cases": 10000,
+      "differences": 0,
+      "first_differences": []
+    },
+    {
+      "rules": "singles",
+      "scheme": "full-record",
+      "cases": 10000,
+      "differences": 0,
+      "first_differences": []
+    }
+  ]
+}

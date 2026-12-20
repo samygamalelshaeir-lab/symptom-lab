@@ -1,0 +1,243 @@
+{
+  "n": 4162,
+  "top1": 3831,
+  "top3": 4103,
+  "top5": 4137,
+  "no_match": 22,
+  "top1_rate": 0.9204709274387314,
+  "top3_rate": 0.9858241230177799,
+  "top5_rate": 0.993993272465161,
+  "per_condition": {
+    "Viral pharyngitis": {
+      "n": 336,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Pneumonia": {
+      "n": 233,
+      "top1": 0.9871244635193133,
+      "top3": 0.9957081545064378,
+      "none": 0
+    },
+    "Panic attack": {
+      "n": 220,
+      "top1": 0.9863636363636363,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Guillain-Barr\u00e9 syndrome": {
+      "n": 193,
+      "top1": 0.9896373056994818,
+      "top3": 0.9896373056994818,
+      "none": 2
+    },
+    "Acute dystonic reactions": {
+      "n": 182,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Bronchitis": {
+      "n": 176,
+      "top1": 0.7272727272727273,
+      "top3": 0.9715909090909091,
+      "none": 1
+    },
+    "Acute pulmonary edema": {
+      "n": 167,
+      "top1": 0.9461077844311377,
+      "top3": 0.9940119760479041,
+      "none": 0
+    },
+    "Bronchiectasis": {
+      "n": 159,
+      "top1": 0.6477987421383647,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Boerhaave": {
+      "n": 148,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Tuberculosis": {
+      "n": 144,
+      "top1": 0.6944444444444444,
+      "top3": 0.9722222222222222,
+      "none": 0
+    },
+    "Atrial fibrillation": {
+      "n": 140,
+      "top1": 0.9857142857142858,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Pulmonary neoplasm": {
+      "n": 138,
+      "top1": 0.855072463768116,
+      "top3": 0.927536231884058,
+      "none": 0
+    },
+    "Pericarditis": {
+      "n": 136,
+      "top1": 0.9411764705882353,
+      "top3": 0.9411764705882353,
+      "none": 8
+    },
+    "Pulmonary embolism": {
+      "n": 134,
+      "top1": 0.917910447761194,
+      "top3": 1.0,
+      "none": 0
+    },
+    "GERD": {
+      "n": 132,
+      "top1": 0.9848484848484849,
+      "top3": 0.9848484848484849,
+      "none": 2
+    },
+    "Possible NSTEMI / STEMI": {
+      "n": 132,
+      "top1": 0.9393939393939394,
+      "top3": 0.9772727272727273,
+      "none": 3
+    },
+    "Bronchospasm / acute asthma exacerbation": {
+      "n": 130,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Anemia": {
+      "n": 128,
+      "top1": 0.90625,
+      "top3": 0.9453125,
+      "none": 4
+    },
+    "Acute COPD exacerbation / infection": {
+      "n": 111,
+      "top1": 0.7477477477477478,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Anaphylaxis": {
+      "n": 111,
+      "top1": 0.990990990990991,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Stable angina": {
+      "n": 105,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "PSVT": {
+      "n": 104,
+      "top1": 0.9423076923076923,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Scombroid food poisoning": {
+      "n": 91,
+      "top1": 0.989010989010989,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Myocarditis": {
+      "n": 88,
+      "top1": 0.6704545454545454,
+      "top3": 0.875,
+      "none": 1
+    },
+    "Sarcoidosis": {
+      "n": 88,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "SLE": {
+      "n": 76,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Unstable angina": {
+      "n": 64,
+      "top1": 0.703125,
+      "top3": 0.9375,
+      "none": 0
+    },
+    "Larygospasm": {
+      "n": 57,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Spontaneous pneumothorax": {
+      "n": 49,
+      "top1": 0.7551020408163265,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Myasthenia gravis": {
+      "n": 46,
+      "top1": 0.9782608695652174,
+      "top3": 0.9782608695652174,
+      "none": 1
+    },
+    "Epiglottitis": {
+      "n": 45,
+      "top1": 0.9111111111111111,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Chagas": {
+      "n": 41,
+      "top1": 0.975609756097561,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Croup": {
+      "n": 25,
+      "top1": 0.96,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Spontaneous rib fracture": {
+      "n": 23,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Cluster headache": {
+      "n": 4,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Bronchiolitis": {
+      "n": 3,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    },
+    "Ebola": {
+      "n": 3,
+      "top1": 1.0,
+      "top3": 1.0,
+      "none": 0
+    }
+  },
+  "per_signal": {
+    "breathing": 3209,
+    "bleeding": 1227,
+    "one-sided": 186,
+    "collapse": 129,
+    "chest": 37,
+    "speech": 23,
+    "swallow": 20
+  }
+}

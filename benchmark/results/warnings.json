@@ -1,0 +1,164 @@
+{
+  "n": 10000,
+  "seed": 42,
+  "stopped": 1162,
+  "banner_records": 4162,
+  "per_signal_warned_only": {
+    "breathing": 3209,
+    "bleeding": 1227,
+    "one-sided": 186,
+    "collapse": 129,
+    "chest": 37,
+    "speech": 23,
+    "swallow": 20
+  },
+  "signals_in_rules": {
+    "breathing": [
+      "E_128",
+      "E_194",
+      "E_66",
+      "E_75"
+    ],
+    "chest": [
+      "E_14"
+    ],
+    "sweat": [
+      "E_50"
+    ],
+    "nausea": [
+      "E_148"
+    ],
+    "fever": [
+      "E_91"
+    ],
+    "stiff-neck": [
+      "E_192"
+    ],
+    "rash": [
+      "E_129"
+    ],
+    "one-sided": [
+      "E_156",
+      "E_176"
+    ],
+    "speech": [
+      "E_63"
+    ],
+    "swallow": [
+      "E_65"
+    ],
+    "collapse": [
+      "E_159",
+      "E_43"
+    ],
+    "bleeding": [
+      "E_140",
+      "E_179",
+      "E_210",
+      "E_45"
+    ],
+    "faint": [
+      "E_76",
+      "E_82"
+    ]
+  },
+  "rules": [
+    [
+      "heart-attack",
+      [
+        [
+          "chest"
+        ],
+        [
+          "breathing",
+          "nausea",
+          "sweat"
+        ]
+      ]
+    ],
+    [
+      "meningitis",
+      [
+        [
+          "fever"
+        ],
+        [
+          "stiff-neck"
+        ],
+        [
+          "rash"
+        ]
+      ]
+    ],
+    [
+      "stroke",
+      [
+        [
+          "one-sided"
+        ],
+        [
+          "speech"
+        ]
+      ]
+    ],
+    [
+      "airway",
+      [
+        [
+          "swallow"
+        ],
+        [
+          "breathing"
+        ]
+      ]
+    ],
+    [
+      "collapse-breathing",
+      [
+        [
+          "collapse"
+        ],
+        [
+          "breathing"
+        ]
+      ]
+    ],
+    [
+      "bleeding-faint",
+      [
+        [
+          "bleeding"
+        ],
+        [
+          "faint"
+        ]
+      ]
+    ]
+  ],
+  "top_conditions_warned_only": {
+    "Viral pharyngitis": 336,
+    "Pneumonia": 233,
+    "Panic attack": 220,
+    "Guillain-Barr\u00e9 syndrome": 193,
+    "Acute dystonic reactions": 182,
+    "Bronchitis": 176,
+    "Acute pulmonary edema": 167,
+    "Bronchiectasis": 159,
+    "Boerhaave": 148,
+    "Tuberculosis": 144,
+    "Atrial fibrillation": 140,
+    "Pulmonary neoplasm": 138,
+    "Pericarditis": 136,
+    "Pulmonary embolism": 134,
+    "GERD": 132
+  },
+  "warning_signal_ids": [
+    "bleeding",
+    "breathing",
+    "chest",
+    "collapse",
+    "one-sided",
+    "speech",
+    "swallow"
+  ]
+}

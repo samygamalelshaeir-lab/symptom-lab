@@ -1,0 +1,1168 @@
+{
+  "full-record": {
+    "label": "full-record",
+    "n": 9536,
+    "top1_all": 0.8001258389261745,
+    "top3_all": 0.8779362416107382,
+    "top5_all": 0.8898909395973155,
+    "shown": 8646,
+    "top1_shown": 0.8824890122600046,
+    "top3_shown": 0.9683090446449225,
+    "top5_shown": 0.9814943326393708,
+    "no_match_shown": 155,
+    "stopped": 890,
+    "stop_rate": 0.09333053691275167,
+    "warned": 5412,
+    "stop_items": {
+      "collapse-breathing": 271,
+      "airway": 215,
+      "heart-attack": 189,
+      "bleeding-faint": 147,
+      "stroke": 68
+    },
+    "per_condition": {
+      "Acute COPD exacerbation / infection": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.685,
+        "top1_shown": 0.685,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Acute dystonic reactions": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.99,
+        "top1_shown": 0.99,
+        "top3_shown": 0.99,
+        "top5_shown": 0.99,
+        "median_rank_shown": 1.0
+      },
+      "Acute laryngitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Acute otitis media": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.575,
+        "top1_shown": 0.575,
+        "top3_shown": 0.975,
+        "top5_shown": 0.975,
+        "median_rank_shown": 1.0
+      },
+      "Acute pulmonary edema": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.965,
+        "top1_shown": 0.965,
+        "top3_shown": 0.995,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "Acute rhinosinusitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.385,
+        "top1_shown": 0.385,
+        "top3_shown": 0.97,
+        "top5_shown": 1.0,
+        "median_rank_shown": 2.0
+      },
+      "Allergic sinusitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.945,
+        "top1_shown": 0.945,
+        "top3_shown": 0.945,
+        "top5_shown": 0.945,
+        "median_rank_shown": 1.0
+      },
+      "Anaphylaxis": {
+        "n": 200,
+        "stopped": 120,
+        "ranked": 80,
+        "top1_all": 0.395,
+        "top1_shown": 0.9875,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Anemia": {
+        "n": 200,
+        "stopped": 147,
+        "ranked": 53,
+        "top1_all": 0.23,
+        "top1_shown": 0.8679245283018868,
+        "top3_shown": 0.9622641509433962,
+        "top5_shown": 0.9622641509433962,
+        "median_rank_shown": 1
+      },
+      "Atrial fibrillation": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.955,
+        "top1_shown": 0.955,
+        "top3_shown": 0.96,
+        "top5_shown": 0.96,
+        "median_rank_shown": 1.0
+      },
+      "Boerhaave": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Bronchiectasis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.54,
+        "top1_shown": 0.54,
+        "top3_shown": 0.98,
+        "top5_shown": 0.98,
+        "median_rank_shown": 1.0
+      },
+      "Bronchiolitis": {
+        "n": 36,
+        "stopped": 0,
+        "ranked": 36,
+        "top1_all": 0.9444444444444444,
+        "top1_shown": 0.9444444444444444,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Bronchitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.755,
+        "top1_shown": 0.755,
+        "top3_shown": 0.95,
+        "top5_shown": 0.985,
+        "median_rank_shown": 1.0
+      },
+      "Bronchospasm / acute asthma exacerbation": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Chagas": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.99,
+        "top1_shown": 0.99,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Chronic rhinosinusitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.97,
+        "top1_shown": 0.97,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Cluster headache": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.55,
+        "top1_shown": 0.55,
+        "top3_shown": 0.81,
+        "top5_shown": 0.81,
+        "median_rank_shown": 1.0
+      },
+      "Croup": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.95,
+        "top1_shown": 0.95,
+        "top3_shown": 0.99,
+        "top5_shown": 0.99,
+        "median_rank_shown": 1.0
+      },
+      "Ebola": {
+        "n": 100,
+        "stopped": 0,
+        "ranked": 100,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Epiglottitis": {
+        "n": 200,
+        "stopped": 142,
+        "ranked": 58,
+        "top1_all": 0.265,
+        "top1_shown": 0.9137931034482759,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "GERD": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.97,
+        "top1_shown": 0.97,
+        "top3_shown": 0.98,
+        "top5_shown": 0.98,
+        "median_rank_shown": 1.0
+      },
+      "Guillain-Barr\u00e9 syndrome": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.995,
+        "top1_shown": 0.995,
+        "top3_shown": 0.995,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "HIV (initial infection)": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.99,
+        "top1_shown": 0.99,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Influenza": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.975,
+        "top1_shown": 0.975,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Inguinal hernia": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.975,
+        "top1_shown": 0.975,
+        "top3_shown": 0.975,
+        "top5_shown": 0.975,
+        "median_rank_shown": 1.0
+      },
+      "Larygospasm": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Localized edema": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.625,
+        "top1_shown": 0.625,
+        "top3_shown": 0.625,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Myasthenia gravis": {
+        "n": 200,
+        "stopped": 141,
+        "ranked": 59,
+        "top1_all": 0.29,
+        "top1_shown": 0.9830508474576272,
+        "top3_shown": 0.9830508474576272,
+        "top5_shown": 0.9830508474576272,
+        "median_rank_shown": 1
+      },
+      "Myocarditis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.655,
+        "top1_shown": 0.655,
+        "top3_shown": 0.94,
+        "top5_shown": 0.975,
+        "median_rank_shown": 1.0
+      },
+      "PSVT": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.95,
+        "top1_shown": 0.95,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Pancreatic neoplasm": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.985,
+        "top1_shown": 0.985,
+        "top3_shown": 0.995,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "Panic attack": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.995,
+        "top1_shown": 0.995,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Pericarditis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.955,
+        "top1_shown": 0.955,
+        "top3_shown": 0.955,
+        "top5_shown": 0.955,
+        "median_rank_shown": 1.0
+      },
+      "Pneumonia": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.98,
+        "top1_shown": 0.98,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Possible NSTEMI / STEMI": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.915,
+        "top1_shown": 0.915,
+        "top3_shown": 0.98,
+        "top5_shown": 0.98,
+        "median_rank_shown": 1.0
+      },
+      "Pulmonary embolism": {
+        "n": 200,
+        "stopped": 90,
+        "ranked": 110,
+        "top1_all": 0.51,
+        "top1_shown": 0.9272727272727272,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Pulmonary neoplasm": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.855,
+        "top1_shown": 0.855,
+        "top3_shown": 0.965,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "SLE": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.995,
+        "top1_shown": 0.995,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Sarcoidosis": {
+        "n": 200,
+        "stopped": 61,
+        "ranked": 139,
+        "top1_all": 0.635,
+        "top1_shown": 0.9136690647482014,
+        "top3_shown": 0.9136690647482014,
+        "top5_shown": 0.9136690647482014,
+        "median_rank_shown": 1
+      },
+      "Scombroid food poisoning": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Spontaneous pneumothorax": {
+        "n": 200,
+        "stopped": 67,
+        "ranked": 133,
+        "top1_all": 0.44,
+        "top1_shown": 0.6616541353383458,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1
+      },
+      "Spontaneous rib fracture": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Stable angina": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Tuberculosis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.705,
+        "top1_shown": 0.705,
+        "top3_shown": 0.95,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "URTI": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.99,
+        "top1_shown": 0.99,
+        "top3_shown": 0.995,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Unstable angina": {
+        "n": 200,
+        "stopped": 122,
+        "ranked": 78,
+        "top1_all": 0.255,
+        "top1_shown": 0.6538461538461539,
+        "top3_shown": 0.9871794871794872,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Viral pharyngitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.89,
+        "top1_shown": 0.89,
+        "top3_shown": 0.985,
+        "top5_shown": 0.985,
+        "median_rank_shown": 1.0
+      },
+      "Whooping cough": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.805,
+        "top1_shown": 0.805,
+        "top3_shown": 0.805,
+        "top5_shown": 0.805,
+        "median_rank_shown": 1.0
+      }
+    },
+    "worst_confusions": [
+      {
+        "truth": "Acute rhinosinusitis",
+        "predicted": "Chronic rhinosinusitis",
+        "count": 115,
+        "share_of_truth_ranked": 0.575
+      },
+      {
+        "truth": "Localized edema",
+        "predicted": "SLE",
+        "count": 75,
+        "share_of_truth_ranked": 0.375
+      },
+      {
+        "truth": "Bronchiectasis",
+        "predicted": "Acute COPD exacerbation / infection",
+        "count": 73,
+        "share_of_truth_ranked": 0.365
+      },
+      {
+        "truth": "Acute COPD exacerbation / infection",
+        "predicted": "Bronchospasm / acute asthma exacerbation",
+        "count": 63,
+        "share_of_truth_ranked": 0.315
+      },
+      {
+        "truth": "Acute otitis media",
+        "predicted": "Viral pharyngitis",
+        "count": 57,
+        "share_of_truth_ranked": 0.285
+      },
+      {
+        "truth": "Cluster headache",
+        "predicted": "Viral pharyngitis",
+        "count": 52,
+        "share_of_truth_ranked": 0.26
+      },
+      {
+        "truth": "Spontaneous pneumothorax",
+        "predicted": "Pericarditis",
+        "count": 42,
+        "share_of_truth_ranked": 0.3157894736842105
+      },
+      {
+        "truth": "Bronchitis",
+        "predicted": "Acute COPD exacerbation / infection",
+        "count": 27,
+        "share_of_truth_ranked": 0.135
+      },
+      {
+        "truth": "Tuberculosis",
+        "predicted": "Bronchiectasis",
+        "count": 25,
+        "share_of_truth_ranked": 0.125
+      },
+      {
+        "truth": "Tuberculosis",
+        "predicted": "Viral pharyngitis",
+        "count": 24,
+        "share_of_truth_ranked": 0.12
+      }
+    ],
+    "source": {
+      "file": "release_test_patients",
+      "records_available": 134529,
+      "sampled": 9536,
+      "seed": 42,
+      "scheme": "balanced (<=200/condition)"
+    }
+  },
+  "interview": {
+    "label": "interview",
+    "n": 9536,
+    "top1_all": 0.805998322147651,
+    "top3_all": 0.878984899328859,
+    "top5_all": 0.8822357382550335,
+    "shown": 8646,
+    "top1_shown": 0.8889659958362248,
+    "top3_shown": 0.9694656488549618,
+    "top5_shown": 0.9730511219060838,
+    "no_match_shown": 110,
+    "stopped": 890,
+    "stop_rate": 0.09333053691275167,
+    "warned": 5412,
+    "stop_items": {
+      "collapse-breathing": 271,
+      "airway": 215,
+      "heart-attack": 189,
+      "bleeding-faint": 147,
+      "stroke": 68
+    },
+    "per_condition": {
+      "Acute COPD exacerbation / infection": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.63,
+        "top1_shown": 0.63,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Acute dystonic reactions": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.995,
+        "top1_shown": 0.995,
+        "top3_shown": 0.995,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "Acute laryngitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.885,
+        "top1_shown": 0.885,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Acute otitis media": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.81,
+        "top1_shown": 0.81,
+        "top3_shown": 0.925,
+        "top5_shown": 0.925,
+        "median_rank_shown": 1.0
+      },
+      "Acute pulmonary edema": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.97,
+        "top1_shown": 0.97,
+        "top3_shown": 0.995,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "Acute rhinosinusitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.385,
+        "top1_shown": 0.385,
+        "top3_shown": 0.96,
+        "top5_shown": 0.97,
+        "median_rank_shown": 2.0
+      },
+      "Allergic sinusitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.945,
+        "top1_shown": 0.945,
+        "top3_shown": 0.945,
+        "top5_shown": 0.945,
+        "median_rank_shown": 1.0
+      },
+      "Anaphylaxis": {
+        "n": 200,
+        "stopped": 120,
+        "ranked": 80,
+        "top1_all": 0.4,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Anemia": {
+        "n": 200,
+        "stopped": 147,
+        "ranked": 53,
+        "top1_all": 0.255,
+        "top1_shown": 0.9622641509433962,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1
+      },
+      "Atrial fibrillation": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.955,
+        "top1_shown": 0.955,
+        "top3_shown": 0.96,
+        "top5_shown": 0.96,
+        "median_rank_shown": 1.0
+      },
+      "Boerhaave": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Bronchiectasis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.905,
+        "top1_shown": 0.905,
+        "top3_shown": 0.98,
+        "top5_shown": 0.98,
+        "median_rank_shown": 1.0
+      },
+      "Bronchiolitis": {
+        "n": 36,
+        "stopped": 0,
+        "ranked": 36,
+        "top1_all": 0.9444444444444444,
+        "top1_shown": 0.9444444444444444,
+        "top3_shown": 0.9444444444444444,
+        "top5_shown": 0.9444444444444444,
+        "median_rank_shown": 1.0
+      },
+      "Bronchitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.78,
+        "top1_shown": 0.78,
+        "top3_shown": 0.96,
+        "top5_shown": 0.97,
+        "median_rank_shown": 1.0
+      },
+      "Bronchospasm / acute asthma exacerbation": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Chagas": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Chronic rhinosinusitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.97,
+        "top1_shown": 0.97,
+        "top3_shown": 0.97,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Cluster headache": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.55,
+        "top1_shown": 0.55,
+        "top3_shown": 0.81,
+        "top5_shown": 0.81,
+        "median_rank_shown": 1.0
+      },
+      "Croup": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.955,
+        "top1_shown": 0.955,
+        "top3_shown": 0.995,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "Ebola": {
+        "n": 100,
+        "stopped": 0,
+        "ranked": 100,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Epiglottitis": {
+        "n": 200,
+        "stopped": 142,
+        "ranked": 58,
+        "top1_all": 0.255,
+        "top1_shown": 0.8793103448275862,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "GERD": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.97,
+        "top1_shown": 0.97,
+        "top3_shown": 0.985,
+        "top5_shown": 0.985,
+        "median_rank_shown": 1.0
+      },
+      "Guillain-Barr\u00e9 syndrome": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "HIV (initial infection)": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Influenza": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.975,
+        "top1_shown": 0.975,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Inguinal hernia": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.975,
+        "top1_shown": 0.975,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Larygospasm": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Localized edema": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.625,
+        "top1_shown": 0.625,
+        "top3_shown": 0.625,
+        "top5_shown": 0.625,
+        "median_rank_shown": 1.0
+      },
+      "Myasthenia gravis": {
+        "n": 200,
+        "stopped": 141,
+        "ranked": 59,
+        "top1_all": 0.29,
+        "top1_shown": 0.9830508474576272,
+        "top3_shown": 0.9830508474576272,
+        "top5_shown": 0.9830508474576272,
+        "median_rank_shown": 1
+      },
+      "Myocarditis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.66,
+        "top1_shown": 0.66,
+        "top3_shown": 0.9,
+        "top5_shown": 0.985,
+        "median_rank_shown": 1.0
+      },
+      "PSVT": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.935,
+        "top1_shown": 0.935,
+        "top3_shown": 0.985,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Pancreatic neoplasm": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.99,
+        "top1_shown": 0.99,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Panic attack": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.995,
+        "top1_shown": 0.995,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Pericarditis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.955,
+        "top1_shown": 0.955,
+        "top3_shown": 0.955,
+        "top5_shown": 0.955,
+        "median_rank_shown": 1.0
+      },
+      "Pneumonia": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.995,
+        "top1_shown": 0.995,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Possible NSTEMI / STEMI": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.915,
+        "top1_shown": 0.915,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Pulmonary embolism": {
+        "n": 200,
+        "stopped": 90,
+        "ranked": 110,
+        "top1_all": 0.53,
+        "top1_shown": 0.9636363636363636,
+        "top3_shown": 0.9818181818181818,
+        "top5_shown": 0.9818181818181818,
+        "median_rank_shown": 1.0
+      },
+      "Pulmonary neoplasm": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.885,
+        "top1_shown": 0.885,
+        "top3_shown": 0.99,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "SLE": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.995,
+        "top1_shown": 0.995,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Sarcoidosis": {
+        "n": 200,
+        "stopped": 61,
+        "ranked": 139,
+        "top1_all": 0.56,
+        "top1_shown": 0.8057553956834532,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1
+      },
+      "Scombroid food poisoning": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Spontaneous pneumothorax": {
+        "n": 200,
+        "stopped": 67,
+        "ranked": 133,
+        "top1_all": 0.44,
+        "top1_shown": 0.6616541353383458,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1
+      },
+      "Spontaneous rib fracture": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Stable angina": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 1.0,
+        "top1_shown": 1.0,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Tuberculosis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.705,
+        "top1_shown": 0.705,
+        "top3_shown": 0.995,
+        "top5_shown": 0.995,
+        "median_rank_shown": 1.0
+      },
+      "URTI": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.91,
+        "top1_shown": 0.91,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Unstable angina": {
+        "n": 200,
+        "stopped": 122,
+        "ranked": 78,
+        "top1_all": 0.29,
+        "top1_shown": 0.7435897435897436,
+        "top3_shown": 1.0,
+        "top5_shown": 1.0,
+        "median_rank_shown": 1.0
+      },
+      "Viral pharyngitis": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.715,
+        "top1_shown": 0.715,
+        "top3_shown": 0.97,
+        "top5_shown": 0.97,
+        "median_rank_shown": 1.0
+      },
+      "Whooping cough": {
+        "n": 200,
+        "stopped": 0,
+        "ranked": 200,
+        "top1_all": 0.805,
+        "top1_shown": 0.805,
+        "top3_shown": 0.805,
+        "top5_shown": 0.805,
+        "median_rank_shown": 1.0
+      }
+    },
+    "worst_confusions": [
+      {
+        "truth": "Acute rhinosinusitis",
+        "predicted": "Chronic rhinosinusitis",
+        "count": 115,
+        "share_of_truth_ranked": 0.575
+      },
+      {
+        "truth": "Localized edema",
+        "predicted": "SLE",
+        "count": 75,
+        "share_of_truth_ranked": 0.375
+      },
+      {
+        "truth": "Acute COPD exacerbation / infection",
+        "predicted": "Bronchospasm / acute asthma exacerbation",
+        "count": 63,
+        "share_of_truth_ranked": 0.315
+      },
+      {
+        "truth": "Cluster headache",
+        "predicted": "Viral pharyngitis",
+        "count": 52,
+        "share_of_truth_ranked": 0.26
+      },
+      {
+        "truth": "Viral pharyngitis",
+        "predicted": "Acute otitis media",
+        "count": 51,
+        "share_of_truth_ranked": 0.255
+      },
+      {
+        "truth": "Spontaneous pneumothorax",
+        "predicted": "Pericarditis",
+        "count": 42,
+        "share_of_truth_ranked": 0.3157894736842105
+      },
+      {
+        "truth": "Myocarditis",
+        "predicted": "Acute pulmonary edema",
+        "count": 30,
+        "share_of_truth_ranked": 0.15
+      },
+      {
+        "truth": "Sarcoidosis",
+        "predicted": "Chagas",
+        "count": 27,
+        "share_of_truth_ranked": 0.19424460431654678
+      },
+      {
+        "truth": "Acute otitis media",
+        "predicted": "Viral pharyngitis",
+        "count": 26,
+        "share_of_truth_ranked": 0.13
+      },
+      {
+        "truth": "Tuberculosis",
+        "predicted": "Bronchiectasis",
+        "count": 25,
+        "share_of_truth_ranked": 0.125
+      }
+    ],
+    "source": {
+      "file": "release_test_patients",
+      "records_available": 134529,
+      "sampled": 9536,
+      "seed": 42,
+      "scheme": "balanced (<=200/condition)"
+    }
+  }
+}

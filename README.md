@@ -66,7 +66,13 @@ The bundled `data/` JSON files are the DDXPlus source, included so the catalog c
 
 The benchmark harness in `benchmark/` is Python 3 and needs the DDXPlus test split downloaded from Figshare; `benchmark/README.md` has the commands.
 
-`docs/` is the built web app that GitHub Pages serves. It is build output, not source.
+`docs/` is the built web app that GitHub Pages serves. It is build output, not source. It was built with:
+
+```sh
+flutter build web --no-web-resources-cdn --base-href /symptom-lab/
+```
+
+The base path matters: served from a project page, an app built with the default `/` base loads nothing and shows a blank screen. `docs/flutter_bootstrap.js` also pins `canvasKitVariant: "full"`, because the Chromium CanvasKit build in this snapshot is truncated; a clean rebuild can drop that pin once `docs/canvaskit/chromium/canvaskit.wasm` is a real file again.
 
 ## Data, sources and licence
 

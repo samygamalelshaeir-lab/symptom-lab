@@ -1,0 +1,64 @@
+{
+  "shown": 8838,
+  "before": {
+    "top1": 0.880968544919665,
+    "top3": 0.9614166100927811
+  },
+  "after": {
+    "top1": 0.8870785245530663,
+    "top3": 0.9678660330391491
+  },
+  "changed": [
+    {
+      "condition": "Epiglottitis",
+      "n": 46,
+      "top1_before": 0.9565217391304348,
+      "top1_after": 0.9130434782608695,
+      "delta": -0.0434782608695653
+    },
+    {
+      "condition": "Croup",
+      "n": 28,
+      "top1_before": 1.0,
+      "top1_after": 0.9642857142857143,
+      "delta": -0.0357142857142857
+    },
+    {
+      "condition": "Larygospasm",
+      "n": 57,
+      "top1_before": 0.0,
+      "top1_after": 1.0,
+      "delta": 1.0
+    }
+  ],
+  "larygospasm": {
+    "profile": [
+      "E_194"
+    ],
+    "n": 57,
+    "top1_before": 0.0,
+    "top1_after": 1.0
+  },
+  "bronchiectasis": {
+    "profile": [
+      "E_201",
+      "E_45",
+      "E_66",
+      "E_77"
+    ],
+    "shared_with_pneumonia": [
+      "E_201",
+      "E_45",
+      "E_66",
+      "E_77"
+    ],
+    "df": {
+      "E_201": 20,
+      "E_45": 6,
+      "E_66": 34,
+      "E_77": 5
+    },
+    "n": 175,
+    "top1": 0.5885714285714285
+  }
+}

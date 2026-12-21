@@ -64,6 +64,8 @@ flutter test
 
 The bundled `data/` JSON files are the DDXPlus source, included so the catalog can be audited and regenerated; the app does not load them at runtime. To regenerate the Dart catalog from them: `python3 tool/generate_catalog.py && dart format lib/catalog_data.dart`.
 
+`assets/rare_hpo.json` is the exception. The file in this repository is an empty placeholder, because the real one is 5.7 MB. `python3 tool/build_rare_data.py` builds it from the HPO release, and the three input files with their download links are in `tool/README-rare-data.md`. The built app under `docs/` already carries the real file, so the live demo works; clone the repo and the rare-disease screen will tell you the data did not load until you build it.
+
 The benchmark harness in `benchmark/` is Python 3 and needs the DDXPlus test split downloaded from Figshare; `benchmark/README.md` has the commands.
 
 `docs/` is the built web app that GitHub Pages serves. It is build output, not source. It was built with:

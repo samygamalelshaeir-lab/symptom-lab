@@ -4,6 +4,8 @@ A small bilingual (Arabic / English) web app that takes a list of symptoms and r
 
 **Live demo: https://samygamalelshaeir-lab.github.io/symptom-lab/**
 
+![Symptom Lab on the live site: a case typed in, ranked patterns below](screenshot.png)
+
 > **This ranks possibilities. It is not a diagnosis and not medical advice.** A result is a similarity match against a research dataset, not a judgement about a person. It cannot rule a condition in or out, its safety rules are examples rather than triage, and it should never be used to choose treatment or to delay care. If something looks like an emergency, call emergency services (Egypt: 123).
 
 ## What it does

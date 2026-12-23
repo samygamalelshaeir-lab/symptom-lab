@@ -87457,7 +87457,7 @@ s=e.f
 if(s.length!==0){p=g.f?"\u0627\u0644\u0645\u0635\u0627\u062f\u0631":"Sources"
 B.c.L(r,A.c([B.aT,A.J(p+": "+new A.ae(s,new A.akQ(g),A.a1(s).i("ae<1,w>")).b5(0," | "),f,f,f,B.nF,f,f)],q))}return A.bW(r,B.an,B.y,B.I)},
 ac8(){var s,r,q=this,p=null,o=q.f,n=A.J(o?"\u062c\u0631\u0651\u0628 \u062d\u0627\u0644\u0629 \u0648\u0647\u0645\u064a\u0629 \u0644\u0634\u062e\u0635 \u0628\u0627\u0644\u063a. \u0627\u0643\u062a\u0628 \u0639\u0631\u0628\u064a \u0623\u0648 \u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0648\u0628\u0639\u062f\u0647\u0627 \u0623\u0643\u062f \u0627\u0644\u0623\u0639\u0631\u0627\u0636 \u0645\u0646 \u0627\u0644\u0642\u0627\u0626\u0645\u0629. \u062f\u0647 \u0645\u0634 \u062a\u0634\u062e\u064a\u0635 \u0648\u0645\u064a\u0646\u0641\u0639\u0634 \u062a\u0639\u062a\u0645\u062f \u0639\u0644\u064a\u0647 \u0641\u064a \u0642\u0631\u0627\u0631 \u0637\u0628\u064a.":"Try a fictional adult case. Use Arabic or English, then confirm symptoms on the checklist. This is not a diagnosis or a care decision.",p,p,p,B.a_,p,p),m=o?"\u0627\u0644\u0623\u0639\u0631\u0627\u0636 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Symptoms (optional)"
-m=A.qe(p,B.bS,!1,p,!0,B.V,p,A.w5(),q.d,p,p,p,p,p,2,A.m8(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,o?"\u0645\u062b\u0627\u0644: \u0639\u0646\u062f\u064a \u0631\u0634\u062d \u0648\u0639\u064a\u0646\u064a\u0627 \u0628\u062a\u062d\u0643\u0646\u064a":"For example: runny nose and itchy eyes",p,p,p,p,p,p,p,p,m,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.ab,!0,p,!0,p,!1,p,B.bK,p,p,p,B.aFB,p,p,p,400,p,5,3,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.cg,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.ay,p,B.cN,p,p,p,p)
+m=A.qe(p,B.bS,!1,p,!0,B.V,p,A.w5(),q.d,p,p,p,p,p,2,A.m8(p,p,p,p,p,p,"",p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,o?"\u0645\u062b\u0627\u0644: \u0639\u0646\u062f\u064a \u0631\u0634\u062d \u0648\u0639\u064a\u0646\u064a\u0627 \u0628\u062a\u062d\u0643\u0646\u064a":"For example: runny nose and itchy eyes",p,p,p,p,p,p,p,p,m,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.ab,!0,p,!0,p,!1,p,B.bK,p,p,p,B.aFB,p,p,p,400,p,5,3,p,!1,"\u2022",p,p,p,p,p,!1,p,p,!1,p,!0,p,B.cg,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.ay,p,B.cN,p,p,p,p)
 o=q.f
 s=A.a80(B.YI,B.aFD,A.J(o?"\u062c\u0631\u0651\u0628 \u0645\u062b\u0627\u0644 \u0648\u0647\u0645\u064a":"Fill a fictional example",p,p,p,p,p,p),new A.akK(q))
 r=t.p
@@ -87519,7 +87519,7 @@ o=A.c([],o)
 for(a6=e.gMW(),q=a6.length,p=e.dy,k=0;k<a6.length;a6.length===q||(0,A.r)(a6),++k){f=a6[k]
 n=p.h(0,f)
 m=$.Hi().h(0,f).c
-o.push(new A.aD(B.ih,A.aM7(new A.ta(d,d,d,e.f?m.b:m.a,d,d,d,d,d,d,d,d,d,d,d,d,!0,!0,!1,d,d,d,d,B.fx,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d),n,80,new A.akG(e,f)),d))}a5.push(A.atm(o,r,B.ac,s))}a6=t._m
+o.push(new A.aD(B.ih,A.aM7(new A.ta(d,d,d,e.f?m.b:m.a,d,d,d,d,d,d,d,d,d,d,d,d,!0,!0,!1,d,d,d,d,B.fx,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,d,"",d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d),n,80,new A.akG(e,f)),d))}a5.push(A.atm(o,r,B.ac,s))}a6=t._m
 if(B.c.n(A.c([e.ay,e.ch,e.CW,e.cx],a6),d)){s=e.f?"\u0644\u0633\u0647 \u0645\u062d\u062a\u0627\u062c \u0625\u062c\u0627\u0628\u0629: ":"Answer to continue: "
 r=A.c([],t.s)
 if(e.ay==null)r.push(e.f?b:c)
